@@ -1,0 +1,7 @@
+# Never commit secrets — that's the whole point of the article
+*.key
+*.env
+reference.key
+.env*
+secrets/
+*.bak
